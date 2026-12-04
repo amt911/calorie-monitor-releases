@@ -1,8 +1,8 @@
 {
-  "versionCode": 30108,
+  "versionCode": 30116,
   "versionName": "0.3.1",
-  "apkUrl": "https://github.com/amt911/calorie-monitor-releases/releases/download/beta-7f0503e1d/calorie-monitor-0.3.1.apk",
-  "sha256": "b93a3682a452166355bc8183e9905367796169998ecdca63f39c859760175e5e",
-  "notes": "Merge pull request #298 from amt911/feat/liquid-density\n\nfeat(food): liquids — approximate density, logging in ml, labels per 100 ml or per litre\n",
-  "publishedAt": "2026-12-04T11:25:57Z"
+  "apkUrl": "https://github.com/amt911/calorie-monitor-releases/releases/download/beta-75d6fb8c4/calorie-monitor-0.3.1.apk",
+  "sha256": "9f91925ddfad1a29b73fb7fd3bd4489b9e805838a2039c7817e0f6b45ed25c45",
+  "notes": "Merge pull request #306 from amt911/fix/adaptive-small-tablet\n\nfeat(adaptive): navigation rail on wide windows, readable width on tablets, mosaic figures that fit small phones\n",
+  "publishedAt": "2026-12-04T17:17:54Z"
 }
