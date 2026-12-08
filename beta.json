@@ -1,8 +1,8 @@
 {
-  "versionCode": 30121,
+  "versionCode": 30130,
   "versionName": "0.3.1",
-  "apkUrl": "https://github.com/amt911/calorie-monitor-releases/releases/download/beta-ba7f4f3c9/calorie-monitor-0.3.1.apk",
-  "sha256": "bca2c2f5b80c4659ebbbee08c79f7fcaf2a5e084c9acd220b2f68c8a6002f53c",
-  "notes": "Merge pull request #309 from amt911/feat/pantry-add-food-parts\n\nfeat(pantry): add with the add-entry screen's header, barcode scanner included\n",
-  "publishedAt": "2026-12-04T22:46:30Z"
+  "apkUrl": "https://github.com/amt911/calorie-monitor-releases/releases/download/beta-8a9589ccd/calorie-monitor-0.3.1.apk",
+  "sha256": "0d0b457896af80d1150350a70de6880d147f19a6aba865dcf59c7d8f05a7f6b5",
+  "notes": "Merge pull request #318 from amt911/feat/achievements\n\nfeat(achievements): badges for days logged, log streak, workouts and workout weeks\n",
+  "publishedAt": "2026-12-08T11:10:17Z"
 }
