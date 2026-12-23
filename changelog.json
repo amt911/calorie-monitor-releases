@@ -1,0 +1,1702 @@
+{
+ "releases": [
+  {
+   "versionCode": 30145,
+   "versionName": "0.3.1",
+   "tag": "beta-047103677",
+   "channel": "beta",
+   "publishedAt": "2026-12-23T22:43:44Z",
+   "entries": [
+    {
+     "type": "fix",
+     "es": "En la descripción de una receta, el botón de título se aplica a toda la línea.",
+     "en": "In a recipe's description, the heading button now applies to the whole line.",
+     "pr": 335
+    },
+    {
+     "type": "feature",
+     "es": "Puedes deshacer una toma marcada por error, desde la lista de hoy.",
+     "en": "You can undo a dose ticked by mistake, from today's list.",
+     "pr": 333
+    },
+    {
+     "type": "fix",
+     "es": "Un aviso de suplemento pospuesto ya no se pierde al reiniciar el móvil.",
+     "en": "A snoozed supplement reminder is no longer lost when the phone restarts.",
+     "pr": 333
+    },
+    {
+     "type": "feature",
+     "es": "Efecto cristal en la barra de abajo: se ve pasar la lista por detrás. Se puede apagar en Perfil.",
+     "en": "Glass effect on the bottom bar: the list shows through as it goes by. You can turn it off in Profile.",
+     "pr": 332
+    },
+    {
+     "type": "fix",
+     "es": "The 3D body no longer closes the app where OpenGL cannot encode sRGB",
+     "en": "The 3D body no longer closes the app where OpenGL cannot encode sRGB",
+     "pr": 331
+    },
+    {
+     "type": "feature",
+     "es": "Puedes crear recordatorios para pastillas y suplementos, marcar tomas y ver el historial de los últimos 30 días.",
+     "en": "You can create pill and supplement reminders, tick doses and see the last 30 days' history.",
+     "pr": 329
+    },
+    {
+     "type": "feature",
+     "es": "La notificación permite marcar Tomada o Posponer 15 min aunque la app esté cerrada, y en la pantalla de bloqueo oculta el nombre.",
+     "en": "The notification lets you mark Taken or Snooze 15 min even with the app closed, and hides the name on the lock screen.",
+     "pr": 329
+    },
+    {
+     "type": "feature",
+     "es": "La barra de abajo es ahora una píldora que flota: la pantalla respira y las listas pasan por detrás.",
+     "en": "The bottom bar is now a floating pill: screens breathe and lists scroll behind it.",
+     "pr": 327
+    },
+    {
+     "type": "feature",
+     "es": "Puedes importar y exportar tus ejercicios en CSV y descargar una plantilla para empezar.",
+     "en": "You can import and export your exercises as CSV and download a template to get started.",
+     "pr": 325
+    },
+    {
+     "type": "feature",
+     "es": "El cuerpo en 3D se mueve con fluidez, y se elige el músculo tocándolo.",
+     "en": "The 3D body moves smoothly, and you pick a muscle by tapping it.",
+     "pr": 328
+    },
+    {
+     "type": "fix",
+     "es": "Guardar un alimento ya no se queda unos 10 segundos pensando al volver a la app o cambiar de red.",
+     "en": "Saving a food no longer hangs for about 10 seconds after coming back to the app or changing network.",
+     "pr": 324
+    },
+    {
+     "type": "fix",
+     "es": "El triángulo de aviso del servidor solo sale cuando el servidor de verdad no responde.",
+     "en": "The server warning triangle only shows when the server really does not answer.",
+     "pr": 324
+    },
+    {
+     "type": "feature",
+     "es": "La pantalla de actualización cuenta qué trae cada versión: novedades, mejoras y arreglos.",
+     "en": "The update screen tells what each release brings: features, improvements and fixes.",
+     "pr": 326
+    },
+    {
+     "type": "feature",
+     "es": "Una notificación avisa cuando sale una versión nueva, y al tocarla abre sus novedades.",
+     "en": "A notification tells you when a new release is out, and opens what is new in it.",
+     "pr": 326
+    },
+    {
+     "type": "fix",
+     "es": "Put the technique video and the Google Images search where they are seen",
+     "en": "Put the technique video and the Google Images search where they are seen",
+     "pr": 322
+    },
+    {
+     "type": "feature",
+     "es": "A flat 2D muscle map, drawn the way fitness apps draw it",
+     "en": "A flat 2D muscle map, drawn the way fitness apps draw it",
+     "pr": 323
+    }
+   ]
+  },
+  {
+   "versionCode": 30130,
+   "versionName": "0.3.1",
+   "tag": "beta-8a9589ccd",
+   "channel": "beta",
+   "publishedAt": "2026-12-08T11:36:45+01:00",
+   "entries": [
+    {
+     "type": "feature",
+     "es": "Badges for days logged, log streak, workouts and workout weeks",
+     "en": "Badges for days logged, log streak, workouts and workout weeks",
+     "pr": 318
+    },
+    {
+     "type": "feature",
+     "es": "Look for a food's picture on Google Images and paste its address",
+     "en": "Look for a food's picture on Google Images and paste its address",
+     "pr": 317
+    },
+    {
+     "type": "feature",
+     "es": "\"Ver técnica en vídeo\" on every exercise, in the editor and mid-session",
+     "en": "\"Ver técnica en vídeo\" on every exercise, in the editor and mid-session",
+     "pr": 316
+    },
+    {
+     "type": "feature",
+     "es": "\"Planificar\" is the add-entry screen itself, scanner included",
+     "en": "\"Planificar\" is the add-entry screen itself, scanner included",
+     "pr": 315
+    },
+    {
+     "type": "feature",
+     "es": "Eat an entry again — a copy onto today, from its menu or from a selection",
+     "en": "Eat an entry again — a copy onto today, from its menu or from a selection",
+     "pr": 313
+    },
+    {
+     "type": "feature",
+     "es": "Adding is a screen of its own, and the list reads by what to use first",
+     "en": "Adding is a screen of its own, and the list reads by what to use first",
+     "pr": 312
+    },
+    {
+     "type": "fix",
+     "es": "A locked account says how long to wait, not \"invalid credentials\"",
+     "en": "A locked account says how long to wait, not \"invalid credentials\"",
+     "pr": 320
+    }
+   ]
+  },
+  {
+   "versionCode": 30121,
+   "versionName": "0.3.1",
+   "tag": "beta-ba7f4f3c9",
+   "channel": "beta",
+   "publishedAt": "2026-12-04T23:02:20+01:00",
+   "entries": [
+    {
+     "type": "feature",
+     "es": "Add with the add-entry screen's header, barcode scanner included",
+     "en": "Add with the add-entry screen's header, barcode scanner included",
+     "pr": 309
+    },
+    {
+     "type": "feature",
+     "es": "An anatomical muscle body for the 2D map and the 3D view; a tap marks the muscle",
+     "en": "An anatomical muscle body for the 2D map and the 3D view; a tap marks the muscle",
+     "pr": 308
+    },
+    {
+     "type": "fix",
+     "es": "Follow the date — a cheat day no longer sits in the goal weeks later",
+     "en": "Follow the date — a cheat day no longer sits in the goal weeks later",
+     "pr": 307
+    }
+   ]
+  },
+  {
+   "versionCode": 30116,
+   "versionName": "0.3.1",
+   "tag": "beta-75d6fb8c4",
+   "channel": "beta",
+   "publishedAt": "2026-12-04T17:33:37+01:00",
+   "entries": [
+    {
+     "type": "feature",
+     "es": "Navigation rail on wide windows, readable width on tablets, mosaic figures that fit small phones",
+     "en": "Navigation rail on wide windows, readable width on tablets, mosaic figures that fit small phones",
+     "pr": 306
+    },
+    {
+     "type": "feature",
+     "es": "The pantry holds the food list's foods, on the food list's card",
+     "en": "The pantry holds the food list's foods, on the food list's card",
+     "pr": 305
+    },
+    {
+     "type": "feature",
+     "es": "Kitchen tools as named tiles; the planner built from the add-entry screen",
+     "en": "Kitchen tools as named tiles; the planner built from the add-entry screen",
+     "pr": 304
+    },
+    {
+     "type": "feature",
+     "es": "Presets and your own liquid densities (CRUD, offline sync); detail per 100 ml / litre",
+     "en": "Presets and your own liquid densities (CRUD, offline sync); detail per 100 ml / litre",
+     "pr": 303
+    },
+    {
+     "type": "feature",
+     "es": "Muscle maps readable at night, red/orange by intensity, smoother 3D body",
+     "en": "Muscle maps readable at night, red/orange by intensity, smoother 3D body",
+     "pr": 301
+    },
+    {
+     "type": "feature",
+     "es": "A meal's part of the day in fixed kcal, not only a percent",
+     "en": "A meal's part of the day in fixed kcal, not only a percent",
+     "pr": 300
+    },
+    {
+     "type": "feature",
+     "es": "Hue dial for the custom palette; splash follows the theme",
+     "en": "Hue dial for the custom palette; splash follows the theme",
+     "pr": 299
+    }
+   ]
+  },
+  {
+   "versionCode": 30108,
+   "versionName": "0.3.1",
+   "tag": "beta-7f0503e1d",
+   "channel": "beta",
+   "publishedAt": "2026-12-04T10:50:39+01:00",
+   "entries": [
+    {
+     "type": "feature",
+     "es": "Liquids — approximate density, logging in ml, labels per 100 ml or per litre",
+     "en": "Liquids — approximate density, logging in ml, labels per 100 ml or per litre",
+     "pr": 298
+    }
+   ]
+  },
+  {
+   "versionCode": 30100,
+   "versionName": "0.3.1",
+   "tag": "v0.3.1",
+   "channel": "stable",
+   "publishedAt": "2026-11-18T19:58:04+01:00",
+   "entries": [
+    {
+     "type": "feature",
+     "es": "\"Con foto\" — estimate a meal eaten out from a photo",
+     "en": "\"Con foto\" — estimate a meal eaten out from a photo",
+     "pr": 289
+    },
+    {
+     "type": "feature",
+     "es": "\"Comí fuera\" — estimate meals eaten out",
+     "en": "\"Comí fuera\" — estimate meals eaten out",
+     "pr": 273
+    },
+    {
+     "type": "feature",
+     "es": "Balance the week across days, with planned cheat days",
+     "en": "Balance the week across days, with planned cheat days",
+     "pr": 271
+    },
+    {
+     "type": "fix",
+     "es": "Stop filling the artifact quota",
+     "en": "Stop filling the artifact quota",
+     "pr": 288
+    },
+    {
+     "type": "fix",
+     "es": "Beta offset counts merges on main, not every commit",
+     "en": "Beta offset counts merges on main, not every commit",
+     "pr": 287
+    }
+   ]
+  },
+  {
+   "versionCode": 30005,
+   "versionName": "0.3.0",
+   "tag": "beta-967676d14",
+   "channel": "beta",
+   "publishedAt": "2026-11-16T19:34:57+01:00",
+   "entries": [
+    {
+     "type": "feature",
+     "es": "\"Comí fuera\" — estimate meals eaten out",
+     "en": "\"Comí fuera\" — estimate meals eaten out",
+     "pr": 273
+    },
+    {
+     "type": "feature",
+     "es": "Balance the week across days, with planned cheat days",
+     "en": "Balance the week across days, with planned cheat days",
+     "pr": 271
+    },
+    {
+     "type": "fix",
+     "es": "Stop filling the artifact quota",
+     "en": "Stop filling the artifact quota",
+     "pr": 288
+    },
+    {
+     "type": "fix",
+     "es": "Beta offset counts merges on main, not every commit",
+     "en": "Beta offset counts merges on main, not every commit",
+     "pr": 287
+    }
+   ]
+  },
+  {
+   "versionCode": 30000,
+   "versionName": "0.3.0",
+   "tag": "v0.3.0",
+   "channel": "stable",
+   "publishedAt": "2026-11-13T16:38:47+01:00",
+   "entries": [
+    {
+     "type": "feature",
+     "es": "Each user keeps their own machine notes (v2, supersedes #268)",
+     "en": "Each user keeps their own machine notes (v2, supersedes #268)",
+     "pr": 270
+    },
+    {
+     "type": "feature",
+     "es": "A tea bag counts more in more water (v2, supersedes #267)",
+     "en": "A tea bag counts more in more water (v2, supersedes #267)",
+     "pr": 269
+    },
+    {
+     "type": "fix",
+     "es": "Wire edit-food barcode scan, serving switch when editing an entry, dismissable undo snackbar",
+     "en": "Wire edit-food barcode scan, serving switch when editing an entry, dismissable undo snackbar",
+     "pr": 260
+    },
+    {
+     "type": "feature",
+     "es": "2D muscle map in the exercise editor (v2, supersedes #277)",
+     "en": "2D muscle map in the exercise editor (v2, supersedes #277)",
+     "pr": 285
+    },
+    {
+     "type": "feature",
+     "es": "Colour palettes — Baldosa, Añil, Botella, Almagre, Grafito (v2, supersedes #276)",
+     "en": "Colour palettes — Baldosa, Añil, Botella, Almagre, Grafito (v2, supersedes #276)",
+     "pr": 284
+    },
+    {
+     "type": "fix",
+     "es": "Say when a recipe photo no longer exists (v2, supersedes #272)",
+     "en": "Say when a recipe photo no longer exists (v2, supersedes #272)",
+     "pr": 283
+    },
+    {
+     "type": "feature",
+     "es": "Notify new releases with the app closed (v2, supersedes #266)",
+     "en": "Notify new releases with the app closed (v2, supersedes #266)",
+     "pr": 282
+    },
+    {
+     "type": "feature",
+     "es": "Edit or remove a habitual from its sheet",
+     "en": "Edit or remove a habitual from its sheet",
+     "pr": 265
+    },
+    {
+     "type": "fix",
+     "es": "Keep the diary out of adb backups and user data out of logs",
+     "en": "Keep the diary out of adb backups and user data out of logs",
+     "pr": 262
+    },
+    {
+     "type": "fix",
+     "es": "Stop showing the API as down when it is up",
+     "en": "Stop showing the API as down when it is up",
+     "pr": 261
+    },
+    {
+     "type": "fix",
+     "es": "Leave nutrition table rows out of the ingredient list",
+     "en": "Leave nutrition table rows out of the ingredient list",
+     "pr": 259
+    },
+    {
+     "type": "fix",
+     "es": "Don't headline an excess smaller than the unit shown",
+     "en": "Don't headline an excess smaller than the unit shown",
+     "pr": 258
+    },
+    {
+     "type": "feature",
+     "es": "Two-step verification (TOTP) — QR setup, recovery codes, code at sign-in",
+     "en": "Two-step verification (TOTP) — QR setup, recovery codes, code at sign-in",
+     "pr": 278
+    },
+    {
+     "type": "feature",
+     "es": "\"¿Olvidaste la contraseña?\" and \"Verifica tu email\" (API #92)",
+     "en": "\"¿Olvidaste la contraseña?\" and \"Verifica tu email\" (API #92)",
+     "pr": 275
+    },
+    {
+     "type": "feature",
+     "es": "Pull to refresh on every workout tab and the catalogue",
+     "en": "Pull to refresh on every workout tab and the catalogue",
+     "pr": 252
+    },
+    {
+     "type": "fix",
+     "es": "Find ingredient headings mid-line and in more languages",
+     "en": "Find ingredient headings mid-line and in more languages",
+     "pr": 251
+    },
+    {
+     "type": "feature",
+     "es": "Teach long-press reorder; bars glide on a spring",
+     "en": "Teach long-press reorder; bars glide on a spring",
+     "pr": 250
+    },
+    {
+     "type": "fix",
+     "es": "Collapsing an entry glides the one below up",
+     "en": "Collapsing an entry glides the one below up",
+     "pr": 245
+    },
+    {
+     "type": "fix",
+     "es": "Forget or re-create rows the server lost",
+     "en": "Forget or re-create rows the server lost",
+     "pr": 248
+    },
+    {
+     "type": "feature",
+     "es": "Separate food and gym brands by kind (Room 29)",
+     "en": "Separate food and gym brands by kind (Room 29)",
+     "pr": 244
+    },
+    {
+     "type": "feature",
+     "es": "Drag to reorder, discreet customize icon, collapse many bars",
+     "en": "Drag to reorder, discreet customize icon, collapse many bars",
+     "pr": 243
+    },
+    {
+     "type": "feature",
+     "es": "Tea bag servings (per 100 ml infusion labels)",
+     "en": "Tea bag servings (per 100 ml infusion labels)",
+     "pr": 242
+    },
+    {
+     "type": "feature",
+     "es": "Detect allergens from ingredients (OCR in any language, typed, OpenFoodFacts)",
+     "en": "Detect allergens from ingredients (OCR in any language, typed, OpenFoodFacts)",
+     "pr": 241
+    },
+    {
+     "type": "feature",
+     "es": "Reorder photos and choose the cover; centre sync badge with the star",
+     "en": "Reorder photos and choose the cover; centre sync badge with the star",
+     "pr": 240
+    },
+    {
+     "type": "fix",
+     "es": "Read real labels — layout, languages, columns, net weight",
+     "en": "Read real labels — layout, languages, columns, net weight",
+     "pr": 238
+    },
+    {
+     "type": "feature",
+     "es": "The sign-in screen in the baldosa world",
+     "en": "The sign-in screen in the baldosa world",
+     "pr": 237
+    },
+    {
+     "type": "feature",
+     "es": "A calendar that marks the days, centred taps, and a session that prefills",
+     "en": "A calendar that marks the days, centred taps, and a session that prefills",
+     "pr": 236
+    },
+    {
+     "type": "feature",
+     "es": "Machines have a brand, and workout items publish at once",
+     "en": "Machines have a brand, and workout items publish at once",
+     "pr": 235
+    },
+    {
+     "type": "fix",
+     "es": "A smooth price chart, and value per € that counts the whole pack",
+     "en": "A smooth price chart, and value per € that counts the whole pack",
+     "pr": 234
+    },
+    {
+     "type": "fix",
+     "es": "Fuller entry rows, a clean collapse, rounded press highlights",
+     "en": "Fuller entry rows, a clean collapse, rounded press highlights",
+     "pr": 233
+    },
+    {
+     "type": "feature",
+     "es": "A sync badge on everything that syncs, in one column",
+     "en": "A sync badge on everything that syncs, in one column",
+     "pr": 232
+    },
+    {
+     "type": "feature",
+     "es": "Ask to run in the background so battery managers don't hold reminders back",
+     "en": "Ask to run in the background so battery managers don't hold reminders back",
+     "pr": 231
+    },
+    {
+     "type": "feature",
+     "es": "Recipe photos reach the server — upload through POST files before pushing",
+     "en": "Recipe photos reach the server — upload through POST files before pushing",
+     "pr": 211
+    },
+    {
+     "type": "improvement",
+     "es": "R8 + baseline profiles, and a benchmark build type to prove it",
+     "en": "R8 + baseline profiles, and a benchmark build type to prove it",
+     "pr": 204
+    },
+    {
+     "type": "improvement",
+     "es": "Lighter food rows — no subcomposed thumbnails, no per-row sheet state",
+     "en": "Lighter food rows — no subcomposed thumbnails, no per-row sheet state",
+     "pr": 203
+    },
+    {
+     "type": "fix",
+     "es": "Swipe actions no longer fire on fast scrolls, and act at once",
+     "en": "Swipe actions no longer fire on fast scrolls, and act at once",
+     "pr": 199
+    },
+    {
+     "type": "feature",
+     "es": "Rework sign-in, sign-up and profile screens",
+     "en": "Rework sign-in, sign-up and profile screens",
+     "pr": 212
+    },
+    {
+     "type": "fix",
+     "es": "Beta offset counts from the last release tag",
+     "en": "Beta offset counts from the last release tag",
+     "pr": 239
+    }
+   ]
+  },
+  {
+   "versionCode": 20021,
+   "versionName": "0.2.0",
+   "tag": "beta-0977ab590",
+   "channel": "beta",
+   "publishedAt": "2026-10-15T21:11:26+02:00",
+   "entries": [
+    {
+     "type": "fix",
+     "es": "Collapsing an entry glides the one below up",
+     "en": "Collapsing an entry glides the one below up",
+     "pr": 245
+    },
+    {
+     "type": "fix",
+     "es": "Forget or re-create rows the server lost",
+     "en": "Forget or re-create rows the server lost",
+     "pr": 248
+    },
+    {
+     "type": "feature",
+     "es": "Separate food and gym brands by kind (Room 29)",
+     "en": "Separate food and gym brands by kind (Room 29)",
+     "pr": 244
+    },
+    {
+     "type": "feature",
+     "es": "Drag to reorder, discreet customize icon, collapse many bars",
+     "en": "Drag to reorder, discreet customize icon, collapse many bars",
+     "pr": 243
+    },
+    {
+     "type": "feature",
+     "es": "Tea bag servings (per 100 ml infusion labels)",
+     "en": "Tea bag servings (per 100 ml infusion labels)",
+     "pr": 242
+    },
+    {
+     "type": "feature",
+     "es": "Detect allergens from ingredients (OCR in any language, typed, OpenFoodFacts)",
+     "en": "Detect allergens from ingredients (OCR in any language, typed, OpenFoodFacts)",
+     "pr": 241
+    },
+    {
+     "type": "feature",
+     "es": "Reorder photos and choose the cover; centre sync badge with the star",
+     "en": "Reorder photos and choose the cover; centre sync badge with the star",
+     "pr": 240
+    }
+   ]
+  },
+  {
+   "versionCode": 20014,
+   "versionName": "0.2.0",
+   "tag": "beta-2fba0919",
+   "channel": "beta",
+   "publishedAt": "2026-10-14T22:16:35+02:00",
+   "entries": [
+    {
+     "type": "fix",
+     "es": "Read real labels — layout, languages, columns, net weight",
+     "en": "Read real labels — layout, languages, columns, net weight",
+     "pr": 238
+    },
+    {
+     "type": "feature",
+     "es": "The sign-in screen in the baldosa world",
+     "en": "The sign-in screen in the baldosa world",
+     "pr": 237
+    },
+    {
+     "type": "feature",
+     "es": "A calendar that marks the days, centred taps, and a session that prefills",
+     "en": "A calendar that marks the days, centred taps, and a session that prefills",
+     "pr": 236
+    },
+    {
+     "type": "feature",
+     "es": "Machines have a brand, and workout items publish at once",
+     "en": "Machines have a brand, and workout items publish at once",
+     "pr": 235
+    },
+    {
+     "type": "fix",
+     "es": "A smooth price chart, and value per € that counts the whole pack",
+     "en": "A smooth price chart, and value per € that counts the whole pack",
+     "pr": 234
+    },
+    {
+     "type": "fix",
+     "es": "Fuller entry rows, a clean collapse, rounded press highlights",
+     "en": "Fuller entry rows, a clean collapse, rounded press highlights",
+     "pr": 233
+    },
+    {
+     "type": "feature",
+     "es": "A sync badge on everything that syncs, in one column",
+     "en": "A sync badge on everything that syncs, in one column",
+     "pr": 232
+    }
+   ]
+  },
+  {
+   "versionCode": 20007,
+   "versionName": "0.2.0",
+   "tag": "beta-06746ff7",
+   "channel": "beta",
+   "publishedAt": "2026-10-12T21:20:50+02:00",
+   "entries": [
+    {
+     "type": "feature",
+     "es": "Ask to run in the background so battery managers don't hold reminders back",
+     "en": "Ask to run in the background so battery managers don't hold reminders back",
+     "pr": 231
+    },
+    {
+     "type": "feature",
+     "es": "Recipe photos reach the server — upload through POST files before pushing",
+     "en": "Recipe photos reach the server — upload through POST files before pushing",
+     "pr": 211
+    },
+    {
+     "type": "improvement",
+     "es": "R8 + baseline profiles, and a benchmark build type to prove it",
+     "en": "R8 + baseline profiles, and a benchmark build type to prove it",
+     "pr": 204
+    },
+    {
+     "type": "improvement",
+     "es": "Lighter food rows — no subcomposed thumbnails, no per-row sheet state",
+     "en": "Lighter food rows — no subcomposed thumbnails, no per-row sheet state",
+     "pr": 203
+    },
+    {
+     "type": "fix",
+     "es": "Swipe actions no longer fire on fast scrolls, and act at once",
+     "en": "Swipe actions no longer fire on fast scrolls, and act at once",
+     "pr": 199
+    },
+    {
+     "type": "feature",
+     "es": "Rework sign-in, sign-up and profile screens",
+     "en": "Rework sign-in, sign-up and profile screens",
+     "pr": 212
+    },
+    {
+     "type": "fix",
+     "es": "Beta offset counts from the last release tag",
+     "en": "Beta offset counts from the last release tag",
+     "pr": 239
+    }
+   ]
+  },
+  {
+   "versionCode": 20000,
+   "versionName": "0.2.0",
+   "tag": "v0.2.0",
+   "channel": "stable",
+   "publishedAt": "2026-10-12T20:41:58+02:00",
+   "entries": [
+    {
+     "type": "feature",
+     "es": "In-app updater with stable/beta channels",
+     "en": "In-app updater with stable/beta channels",
+     "pr": 206
+    },
+    {
+     "type": "feature",
+     "es": "Sync feedback in the recipe book — pull to sync, pending count, result",
+     "en": "Sync feedback in the recipe book — pull to sync, pending count, result",
+     "pr": 205
+    },
+    {
+     "type": "feature",
+     "es": "Pictures from a web address are kept, not lost on sync",
+     "en": "Pictures from a web address are kept, not lost on sync",
+     "pr": 202
+    },
+    {
+     "type": "fix",
+     "es": "Sync badge in a fixed trailing slot, as a real button",
+     "en": "Sync badge in a fixed trailing slot, as a real button",
+     "pr": 195
+    },
+    {
+     "type": "fix",
+     "es": "Fire meal reminders on time and keep them alive",
+     "en": "Fire meal reminders on time and keep them alive",
+     "pr": 193
+    },
+    {
+     "type": "feature",
+     "es": "A vivid home — añil hero, Lucide icons, FABs that say what they add",
+     "en": "A vivid home — añil hero, Lucide icons, FABs that say what they add",
+     "pr": 227
+    },
+    {
+     "type": "feature",
+     "es": "Profile photo on the Active Storage model",
+     "en": "Profile photo on the Active Storage model",
+     "pr": 226
+    },
+    {
+     "type": "feature",
+     "es": "Baldosa hidráulica — the app's own visual world",
+     "en": "Baldosa hidráulica — the app's own visual world",
+     "pr": 225
+    },
+    {
+     "type": "feature",
+     "es": "Compose Unstyled phase 7 — icon buttons, FABs, bottom bar",
+     "en": "Compose Unstyled phase 7 — icon buttons, FABs, bottom bar",
+     "pr": 222
+    },
+    {
+     "type": "feature",
+     "es": "Dialogs and bottom sheets on Cm components — phase 6",
+     "en": "Dialogs and bottom sheets on Cm components — phase 6",
+     "pr": 221
+    },
+    {
+     "type": "feature",
+     "es": "Chips and segmented buttons on Cm components — phase 5b",
+     "en": "Chips and segmented buttons on Cm components — phase 5b",
+     "pr": 220
+    },
+    {
+     "type": "feature",
+     "es": "Switches, radio and checkbox on Compose Unstyled — phase 5",
+     "en": "Switches, radio and checkbox on Compose Unstyled — phase 5",
+     "pr": 219
+    },
+    {
+     "type": "feature",
+     "es": "Text fields on CmTextField — Compose Unstyled phase 4",
+     "en": "Text fields on CmTextField — Compose Unstyled phase 4",
+     "pr": 218
+    },
+    {
+     "type": "feature",
+     "es": "Cards and FormSection on CmCard — Compose Unstyled phase 3",
+     "en": "Cards and FormSection on CmCard — Compose Unstyled phase 3",
+     "pr": 217
+    },
+    {
+     "type": "feature",
+     "es": "Every button is a CmButton — Compose Unstyled phase 2",
+     "en": "Every button is a CmButton — Compose Unstyled phase 2",
+     "pr": 216
+    },
+    {
+     "type": "feature",
+     "es": "Own design system on Compose Unstyled — phase 1",
+     "en": "Own design system on Compose Unstyled — phase 1",
+     "pr": 213
+    },
+    {
+     "type": "fix",
+     "es": "Diary entries created under their own id — no more triplicated entries",
+     "en": "Diary entries created under their own id — no more triplicated entries",
+     "pr": 215
+    },
+    {
+     "type": "feature",
+     "es": "Servings, prepared drinks and price per serving, ported onto the SyncEngine chain (v26)",
+     "en": "Servings, prepared drinks and price per serving, ported onto the SyncEngine chain (v26)",
+     "pr": 201
+    },
+    {
+     "type": "feature",
+     "es": "Link HSN products by size and flavour, ported onto the SyncEngine chain",
+     "en": "Link HSN products by size and flavour, ported onto the SyncEngine chain",
+     "pr": 200
+    },
+    {
+     "type": "feature",
+     "es": "Price-drop alerts and cheaper alternatives, ported onto the SyncEngine chain",
+     "en": "Price-drop alerts and cheaper alternatives, ported onto the SyncEngine chain",
+     "pr": 198
+    },
+    {
+     "type": "feature",
+     "es": "Prices card, screen and zone, ported onto the SyncEngine chain",
+     "en": "Prices card, screen and zone, ported onto the SyncEngine chain",
+     "pr": 197
+    },
+    {
+     "type": "feature",
+     "es": "Price at log time, ported onto the SyncEngine chain (v25)",
+     "en": "Price at log time, ported onto the SyncEngine chain (v25)",
+     "pr": 196
+    },
+    {
+     "type": "fix",
+     "es": "Entry create keeps in-flight edits, price on the conflict card, compact free-day row on Home",
+     "en": "Entry create keeps in-flight edits, price on the conflict card, compact free-day row on Home",
+     "pr": 194
+    },
+    {
+     "type": "feature",
+     "es": "Conflict-free automatic prices — #138 on the SyncEngine (supersedes #138)",
+     "en": "Conflict-free automatic prices — #138 on the SyncEngine (supersedes #138)",
+     "pr": 190
+    },
+    {
+     "type": "feature",
+     "es": "Copy meals from another day + habituales — #160 on the workout chain (supersedes #160)",
+     "en": "Copy meals from another day + habituales — #160 on the workout chain (supersedes #160)",
+     "pr": 189
+    },
+    {
+     "type": "feature",
+     "es": "Phase 6 — sessions, timer, cardio, routines, calendar, sharing — #170 on the SyncEngine (supersedes #170)",
+     "en": "Phase 6 — sessions, timer, cardio, routines, calendar, sharing — #170 on the SyncEngine (supersedes #170)",
+     "pr": 188
+    },
+    {
+     "type": "feature",
+     "es": "Exercise and machine catalogues — #148 on the SyncEngine (supersedes #148)",
+     "en": "Exercise and machine catalogues — #148 on the SyncEngine (supersedes #148)",
+     "pr": 187
+    },
+    {
+     "type": "feature",
+     "es": "Organizer data, domain and sync — on the SyncEngine (supersedes #139)",
+     "en": "Organizer data, domain and sync — on the SyncEngine (supersedes #139)",
+     "pr": 186
+    },
+    {
+     "type": "improvement",
+     "es": "One GET /sync/changes per pass skips the pulls it proves empty (4/4)",
+     "en": "One GET /sync/changes per pass skips the pulls it proves empty (4/4)",
+     "pr": 157
+    },
+    {
+     "type": "fix",
+     "es": "Only product barcodes, read twice, with a valid check digit",
+     "en": "Only product barcodes, read twice, with a valid check digit",
+     "pr": 228
+    },
+    {
+     "type": "fix",
+     "es": "Save bar hidden by the keyboard, and the four Maestro flows that failed on main",
+     "en": "Save bar hidden by the keyboard, and the four Maestro flows that failed on main",
+     "pr": 172
+    },
+    {
+     "type": "fix",
+     "es": "Show server conflicts, localize gender, calculate goals",
+     "en": "Show server conflicts, localize gender, calculate goals",
+     "pr": 183
+    },
+    {
+     "type": "fix",
+     "es": "Save bar no longer leaves a gap on scroll or keyboard",
+     "en": "Save bar no longer leaves a gap on scroll or keyboard",
+     "pr": 182
+    },
+    {
+     "type": "fix",
+     "es": "Fixed version for debug builds, tag only for release",
+     "en": "Fixed version for debug builds, tag only for release",
+     "pr": null
+    },
+    {
+     "type": "fix",
+     "es": "Same versionName on CI and every clone, so the cache matches",
+     "en": "Same versionName on CI and every clone, so the cache matches",
+     "pr": null
+    },
+    {
+     "type": "fix",
+     "es": "Turn off the local build cache when pushing to the remote",
+     "en": "Turn off the local build cache when pushing to the remote",
+     "pr": 179
+    },
+    {
+     "type": "fix",
+     "es": "Failures that never reach the server spend no retry",
+     "en": "Failures that never reach the server spend no retry",
+     "pr": 175
+    },
+    {
+     "type": "fix",
+     "es": "Flows 27/42 — close the lingering keyboard (guarded), suite runs with animations off",
+     "en": "Flows 27/42 — close the lingering keyboard (guarded), suite runs with animations off",
+     "pr": 168
+    },
+    {
+     "type": "fix",
+     "es": "Self-seed flow 38's catalogue paging fixture",
+     "en": "Self-seed flow 38's catalogue paging fixture",
+     "pr": 166
+    },
+    {
+     "type": "fix",
+     "es": "A new account gets its default meals on first launch",
+     "en": "A new account gets its default meals on first launch",
+     "pr": 145
+    },
+    {
+     "type": "fix",
+     "es": "Merge duplicate ingredients so recipe sync stops failing with 400 (+ recover stuck recipes)",
+     "en": "Merge duplicate ingredients so recipe sync stops failing with 400 (+ recover stuck recipes)",
+     "pr": 161
+    },
+    {
+     "type": "fix",
+     "es": "Per-100 g price on the detail screen, nutrients unchanged",
+     "en": "Per-100 g price on the detail screen, nutrients unchanged",
+     "pr": 151
+    },
+    {
+     "type": "fix",
+     "es": "Store a food the server sends already deleted as deleted",
+     "en": "Store a food the server sends already deleted as deleted",
+     "pr": 143
+    },
+    {
+     "type": "fix",
+     "es": "Pull LogRecipeSheet's confirm button out of the gesture band",
+     "en": "Pull LogRecipeSheet's confirm button out of the gesture band",
+     "pr": 144
+    },
+    {
+     "type": "improvement",
+     "es": "Skip screen-open refreshes within 60 s of a completed pass",
+     "en": "Skip screen-open refreshes within 60 s of a completed pass",
+     "pr": 147
+    },
+    {
+     "type": "improvement",
+     "es": "Stop /health polling, fold write-triggered syncs, one-pass manual sync",
+     "en": "Stop /health polling, fold write-triggered syncs, one-pass manual sync",
+     "pr": 141
+    },
+    {
+     "type": "feature",
+     "es": "Value metrics in the catalogue, detail and list (PR B)",
+     "en": "Value metrics in the catalogue, detail and list (PR B)",
+     "pr": 136
+    },
+    {
+     "type": "feature",
+     "es": "Server-side paged catalogue for 1M foods, offline-first",
+     "en": "Server-side paged catalogue for 1M foods, offline-first",
+     "pr": 133
+    },
+    {
+     "type": "feature",
+     "es": "Sort the food catalogue by name, calories or price",
+     "en": "Sort the food catalogue by name, calories or price",
+     "pr": 116
+    },
+    {
+     "type": "fix",
+     "es": "Harden JWT storage and transport",
+     "en": "Harden JWT storage and transport",
+     "pr": 129
+    },
+    {
+     "type": "feature",
+     "es": "Export the food catalogue as CSV",
+     "en": "Export the food catalogue as CSV",
+     "pr": 117
+    },
+    {
+     "type": "feature",
+     "es": "Staggered entrance animation for the meal list",
+     "en": "Staggered entrance animation for the meal list",
+     "pr": 119
+    },
+    {
+     "type": "fix",
+     "es": "Reconcile persisted meal reminders on init",
+     "en": "Reconcile persisted meal reminders on init",
+     "pr": 120
+    },
+    {
+     "type": "feature",
+     "es": "Share today's macro summary as text",
+     "en": "Share today's macro summary as text",
+     "pr": 115
+    },
+    {
+     "type": "fix",
+     "es": "Bajar una receta sin pics/utensils daba NPE y tumbaba cada pase",
+     "en": "Bajar una receta sin pics/utensils daba NPE y tumbaba cada pase",
+     "pr": 113
+    },
+    {
+     "type": "fix",
+     "es": "Un pase que falla se iba a horas de backoff y bloqueaba todo lo demás",
+     "en": "Un pase que falla se iba a horas de backoff y bloqueaba todo lo demás",
+     "pr": 112
+    },
+    {
+     "type": "feature",
+     "es": "El recetario reutiliza el badge de sincronización",
+     "en": "El recetario reutiliza el badge de sincronización",
+     "pr": 111
+    },
+    {
+     "type": "fix",
+     "es": "El visor de fotos a pantalla completa no se podía deslizar",
+     "en": "El visor de fotos a pantalla completa no se podía deslizar",
+     "pr": 110
+    },
+    {
+     "type": "fix",
+     "es": "Un push rechazado guardaba el código HTTP y tiraba el motivo",
+     "en": "Un push rechazado guardaba el código HTTP y tiraba el motivo",
+     "pr": 109
+    },
+    {
+     "type": "feature",
+     "es": "The ingredient row reuses add-an-entry's weight header",
+     "en": "The ingredient row reuses add-an-entry's weight header",
+     "pr": 108
+    },
+    {
+     "type": "feature",
+     "es": "The log sheet reads like the add-food screen",
+     "en": "The log sheet reads like the add-food screen",
+     "pr": 105
+    },
+    {
+     "type": "fix",
+     "es": "The recipe editor insets for the keyboard",
+     "en": "The recipe editor insets for the keyboard",
+     "pr": 103
+    },
+    {
+     "type": "fix",
+     "es": "The detail's ingredients read as one block",
+     "en": "The detail's ingredients read as one block",
+     "pr": 104
+    },
+    {
+     "type": "feature",
+     "es": "An optional utensils list",
+     "en": "An optional utensils list",
+     "pr": 107
+    },
+    {
+     "type": "feature",
+     "es": "A photo carousel with a full-screen viewer",
+     "en": "A photo carousel with a full-screen viewer",
+     "pr": 106
+    },
+    {
+     "type": "feature",
+     "es": "A recipe carries extra photos and a utensils list",
+     "en": "A recipe carries extra photos and a utensils list",
+     "pr": 95
+    },
+    {
+     "type": "fix",
+     "es": "The editor's ingredient search gets the barcode scanner",
+     "en": "The editor's ingredient search gets the barcode scanner",
+     "pr": 98
+    },
+    {
+     "type": "feature",
+     "es": "One food row everywhere, live macros in the editor, and a detail that reads against your day",
+     "en": "One food row everywhere, live macros in the editor, and a detail that reads against your day",
+     "pr": 91
+    },
+    {
+     "type": "fix",
+     "es": "A swiped ingredient row acts on the food it shows, and the edit screen can scan",
+     "en": "A swiped ingredient row acts on the food it shows, and the edit screen can scan",
+     "pr": 90
+    },
+    {
+     "type": "feature",
+     "es": "Custom serving size, and three Maestro fixes it uncovered",
+     "en": "Custom serving size, and three Maestro fixes it uncovered",
+     "pr": 88
+    },
+    {
+     "type": "fix",
+     "es": "Stop hard-deleting foods so past diary entries keep their ingredients",
+     "en": "Stop hard-deleting foods so past diary entries keep their ingredients",
+     "pr": 84
+    },
+    {
+     "type": "feature",
+     "es": "Recipe book — list, detail, editor, log-with-tweaks, sync conflicts",
+     "en": "Recipe book — list, detail, editor, log-with-tweaks, sync conflicts",
+     "pr": 83
+    },
+    {
+     "type": "fix",
+     "es": "Count the macro value up whenever it changes, not only on first load",
+     "en": "Count the macro value up whenever it changes, not only on first load",
+     "pr": 102
+    },
+    {
+     "type": "feature",
+     "es": "Count-up animation for macro values",
+     "en": "Count-up animation for macro values",
+     "pr": 57
+    },
+    {
+     "type": "improvement",
+     "es": "Gradle build cache, and lint moves from pre-commit to pre-push",
+     "en": "Gradle build cache, and lint moves from pre-commit to pre-push",
+     "pr": 86
+    },
+    {
+     "type": "improvement",
+     "es": "Stop 00-login.yaml wasting 15s waiting for the rare screen",
+     "en": "Stop 00-login.yaml wasting 15s waiting for the rare screen",
+     "pr": 85
+    },
+    {
+     "type": "feature",
+     "es": "Warmer empty state for the food list",
+     "en": "Warmer empty state for the food list",
+     "pr": 55
+    },
+    {
+     "type": "fix",
+     "es": "Borrar el código de barras de un alimento llega al servidor",
+     "en": "Borrar el código de barras de un alimento llega al servidor",
+     "pr": 82
+    },
+    {
+     "type": "fix",
+     "es": "Una fila en conflicto conserva los valores del usuario",
+     "en": "Una fila en conflicto conserva los valores del usuario",
+     "pr": 81
+    }
+   ]
+  },
+  {
+   "versionCode": 10183,
+   "versionName": "0.1.1",
+   "tag": "beta-5b0a93dd",
+   "channel": "beta",
+   "publishedAt": "2026-10-05T21:03:07+02:00",
+   "entries": [
+    {
+     "type": "fix",
+     "es": "Show server conflicts, localize gender, calculate goals",
+     "en": "Show server conflicts, localize gender, calculate goals",
+     "pr": 183
+    },
+    {
+     "type": "fix",
+     "es": "Save bar no longer leaves a gap on scroll or keyboard",
+     "en": "Save bar no longer leaves a gap on scroll or keyboard",
+     "pr": 182
+    },
+    {
+     "type": "fix",
+     "es": "Fixed version for debug builds, tag only for release",
+     "en": "Fixed version for debug builds, tag only for release",
+     "pr": null
+    },
+    {
+     "type": "fix",
+     "es": "Same versionName on CI and every clone, so the cache matches",
+     "en": "Same versionName on CI and every clone, so the cache matches",
+     "pr": null
+    },
+    {
+     "type": "fix",
+     "es": "Turn off the local build cache when pushing to the remote",
+     "en": "Turn off the local build cache when pushing to the remote",
+     "pr": 179
+    },
+    {
+     "type": "fix",
+     "es": "Failures that never reach the server spend no retry",
+     "en": "Failures that never reach the server spend no retry",
+     "pr": 175
+    },
+    {
+     "type": "fix",
+     "es": "Flows 27/42 — close the lingering keyboard (guarded), suite runs with animations off",
+     "en": "Flows 27/42 — close the lingering keyboard (guarded), suite runs with animations off",
+     "pr": 168
+    },
+    {
+     "type": "fix",
+     "es": "Self-seed flow 38's catalogue paging fixture",
+     "en": "Self-seed flow 38's catalogue paging fixture",
+     "pr": 166
+    },
+    {
+     "type": "fix",
+     "es": "A new account gets its default meals on first launch",
+     "en": "A new account gets its default meals on first launch",
+     "pr": 145
+    },
+    {
+     "type": "fix",
+     "es": "Merge duplicate ingredients so recipe sync stops failing with 400 (+ recover stuck recipes)",
+     "en": "Merge duplicate ingredients so recipe sync stops failing with 400 (+ recover stuck recipes)",
+     "pr": 161
+    },
+    {
+     "type": "fix",
+     "es": "Per-100 g price on the detail screen, nutrients unchanged",
+     "en": "Per-100 g price on the detail screen, nutrients unchanged",
+     "pr": 151
+    }
+   ]
+  },
+  {
+   "versionCode": 10160,
+   "versionName": "0.1.1",
+   "tag": "beta-6e4834c",
+   "channel": "beta",
+   "publishedAt": "2026-09-29T23:46:11+02:00",
+   "entries": [
+    {
+     "type": "fix",
+     "es": "Store a food the server sends already deleted as deleted",
+     "en": "Store a food the server sends already deleted as deleted",
+     "pr": 143
+    },
+    {
+     "type": "fix",
+     "es": "Pull LogRecipeSheet's confirm button out of the gesture band",
+     "en": "Pull LogRecipeSheet's confirm button out of the gesture band",
+     "pr": 144
+    },
+    {
+     "type": "improvement",
+     "es": "Skip screen-open refreshes within 60 s of a completed pass",
+     "en": "Skip screen-open refreshes within 60 s of a completed pass",
+     "pr": 147
+    },
+    {
+     "type": "improvement",
+     "es": "Stop /health polling, fold write-triggered syncs, one-pass manual sync",
+     "en": "Stop /health polling, fold write-triggered syncs, one-pass manual sync",
+     "pr": 141
+    }
+   ]
+  },
+  {
+   "versionCode": 10153,
+   "versionName": "0.1.1",
+   "tag": "beta-74ea2f3",
+   "channel": "beta",
+   "publishedAt": "2026-09-23T23:00:33+02:00",
+   "entries": [
+    {
+     "type": "feature",
+     "es": "Value metrics in the catalogue, detail and list (PR B)",
+     "en": "Value metrics in the catalogue, detail and list (PR B)",
+     "pr": 136
+    }
+   ]
+  },
+  {
+   "versionCode": 10152,
+   "versionName": "0.1.1",
+   "tag": "beta-e416969",
+   "channel": "beta",
+   "publishedAt": "2026-09-19T17:19:01+02:00",
+   "entries": [
+    {
+     "type": "feature",
+     "es": "Server-side paged catalogue for 1M foods, offline-first",
+     "en": "Server-side paged catalogue for 1M foods, offline-first",
+     "pr": 133
+    },
+    {
+     "type": "feature",
+     "es": "Sort the food catalogue by name, calories or price",
+     "en": "Sort the food catalogue by name, calories or price",
+     "pr": 116
+    }
+   ]
+  },
+  {
+   "versionCode": 10150,
+   "versionName": "0.1.1",
+   "tag": "beta-455b81f",
+   "channel": "beta",
+   "publishedAt": "2026-09-18T18:14:30+02:00",
+   "entries": [
+    {
+     "type": "fix",
+     "es": "Harden JWT storage and transport",
+     "en": "Harden JWT storage and transport",
+     "pr": 129
+    },
+    {
+     "type": "feature",
+     "es": "Export the food catalogue as CSV",
+     "en": "Export the food catalogue as CSV",
+     "pr": 117
+    },
+    {
+     "type": "feature",
+     "es": "Staggered entrance animation for the meal list",
+     "en": "Staggered entrance animation for the meal list",
+     "pr": 119
+    },
+    {
+     "type": "fix",
+     "es": "Reconcile persisted meal reminders on init",
+     "en": "Reconcile persisted meal reminders on init",
+     "pr": 120
+    },
+    {
+     "type": "feature",
+     "es": "Share today's macro summary as text",
+     "en": "Share today's macro summary as text",
+     "pr": 115
+    }
+   ]
+  },
+  {
+   "versionCode": 10139,
+   "versionName": "0.1.1",
+   "tag": "beta-2464fe7",
+   "channel": "beta",
+   "publishedAt": "2026-09-12T19:23:28+02:00",
+   "entries": []
+  },
+  {
+   "versionCode": 10138,
+   "versionName": "0.1.1",
+   "tag": "beta-8dd6dd0",
+   "channel": "beta",
+   "publishedAt": "2026-09-12T17:50:04+02:00",
+   "entries": [
+    {
+     "type": "fix",
+     "es": "Bajar una receta sin pics/utensils daba NPE y tumbaba cada pase",
+     "en": "Bajar una receta sin pics/utensils daba NPE y tumbaba cada pase",
+     "pr": 113
+    },
+    {
+     "type": "fix",
+     "es": "Un pase que falla se iba a horas de backoff y bloqueaba todo lo demás",
+     "en": "Un pase que falla se iba a horas de backoff y bloqueaba todo lo demás",
+     "pr": 112
+    },
+    {
+     "type": "feature",
+     "es": "El recetario reutiliza el badge de sincronización",
+     "en": "El recetario reutiliza el badge de sincronización",
+     "pr": 111
+    },
+    {
+     "type": "fix",
+     "es": "El visor de fotos a pantalla completa no se podía deslizar",
+     "en": "El visor de fotos a pantalla completa no se podía deslizar",
+     "pr": 110
+    },
+    {
+     "type": "fix",
+     "es": "Un push rechazado guardaba el código HTTP y tiraba el motivo",
+     "en": "Un push rechazado guardaba el código HTTP y tiraba el motivo",
+     "pr": 109
+    },
+    {
+     "type": "feature",
+     "es": "The ingredient row reuses add-an-entry's weight header",
+     "en": "The ingredient row reuses add-an-entry's weight header",
+     "pr": 108
+    },
+    {
+     "type": "feature",
+     "es": "The log sheet reads like the add-food screen",
+     "en": "The log sheet reads like the add-food screen",
+     "pr": 105
+    },
+    {
+     "type": "fix",
+     "es": "The recipe editor insets for the keyboard",
+     "en": "The recipe editor insets for the keyboard",
+     "pr": 103
+    },
+    {
+     "type": "fix",
+     "es": "The detail's ingredients read as one block",
+     "en": "The detail's ingredients read as one block",
+     "pr": 104
+    },
+    {
+     "type": "feature",
+     "es": "An optional utensils list",
+     "en": "An optional utensils list",
+     "pr": 107
+    },
+    {
+     "type": "feature",
+     "es": "A photo carousel with a full-screen viewer",
+     "en": "A photo carousel with a full-screen viewer",
+     "pr": 106
+    },
+    {
+     "type": "feature",
+     "es": "A recipe carries extra photos and a utensils list",
+     "en": "A recipe carries extra photos and a utensils list",
+     "pr": 95
+    },
+    {
+     "type": "fix",
+     "es": "The editor's ingredient search gets the barcode scanner",
+     "en": "The editor's ingredient search gets the barcode scanner",
+     "pr": 98
+    },
+    {
+     "type": "feature",
+     "es": "One food row everywhere, live macros in the editor, and a detail that reads against your day",
+     "en": "One food row everywhere, live macros in the editor, and a detail that reads against your day",
+     "pr": 91
+    },
+    {
+     "type": "fix",
+     "es": "A swiped ingredient row acts on the food it shows, and the edit screen can scan",
+     "en": "A swiped ingredient row acts on the food it shows, and the edit screen can scan",
+     "pr": 90
+    },
+    {
+     "type": "feature",
+     "es": "Custom serving size, and three Maestro fixes it uncovered",
+     "en": "Custom serving size, and three Maestro fixes it uncovered",
+     "pr": 88
+    },
+    {
+     "type": "fix",
+     "es": "Stop hard-deleting foods so past diary entries keep their ingredients",
+     "en": "Stop hard-deleting foods so past diary entries keep their ingredients",
+     "pr": 84
+    },
+    {
+     "type": "feature",
+     "es": "Recipe book — list, detail, editor, log-with-tweaks, sync conflicts",
+     "en": "Recipe book — list, detail, editor, log-with-tweaks, sync conflicts",
+     "pr": 83
+    },
+    {
+     "type": "fix",
+     "es": "Count the macro value up whenever it changes, not only on first load",
+     "en": "Count the macro value up whenever it changes, not only on first load",
+     "pr": 102
+    },
+    {
+     "type": "feature",
+     "es": "Count-up animation for macro values",
+     "en": "Count-up animation for macro values",
+     "pr": 57
+    },
+    {
+     "type": "improvement",
+     "es": "Gradle build cache, and lint moves from pre-commit to pre-push",
+     "en": "Gradle build cache, and lint moves from pre-commit to pre-push",
+     "pr": 86
+    },
+    {
+     "type": "improvement",
+     "es": "Stop 00-login.yaml wasting 15s waiting for the rare screen",
+     "en": "Stop 00-login.yaml wasting 15s waiting for the rare screen",
+     "pr": 85
+    },
+    {
+     "type": "feature",
+     "es": "Warmer empty state for the food list",
+     "en": "Warmer empty state for the food list",
+     "pr": 55
+    },
+    {
+     "type": "fix",
+     "es": "Borrar el código de barras de un alimento llega al servidor",
+     "en": "Borrar el código de barras de un alimento llega al servidor",
+     "pr": 82
+    },
+    {
+     "type": "fix",
+     "es": "Una fila en conflicto conserva los valores del usuario",
+     "en": "Una fila en conflicto conserva los valores del usuario",
+     "pr": 81
+    }
+   ]
+  },
+  {
+   "versionCode": 10101,
+   "versionName": "0.1.1",
+   "tag": "beta-5eaa14f",
+   "channel": "beta",
+   "publishedAt": "2026-09-04T20:55:01+02:00",
+   "entries": []
+  },
+  {
+   "versionCode": 10100,
+   "versionName": "0.1.1",
+   "tag": "v0.1.1",
+   "channel": "stable",
+   "publishedAt": "2026-09-03T12:51:16+02:00",
+   "entries": [
+    {
+     "type": "feature",
+     "es": "Delta sync client — watermark + tombstones (?since=)",
+     "en": "Delta sync client — watermark + tombstones (?since=)",
+     "pr": 65
+    }
+   ]
+  },
+  {
+   "versionCode": 10000,
+   "versionName": "0.1.0",
+   "tag": "v0.1.0",
+   "channel": "stable",
+   "publishedAt": "2026-09-01T10:29:37+02:00",
+   "entries": [
+    {
+     "type": "fix",
+     "es": "Run Semgrep on Debian's Python instead of setup-python",
+     "en": "Run Semgrep on Debian's Python instead of setup-python",
+     "pr": null
+    },
+    {
+     "type": "fix",
+     "es": "Make the build fit the runner instead of fighting its cgroup",
+     "en": "Make the build fit the runner instead of fighting its cgroup",
+     "pr": null
+    },
+    {
+     "type": "fix",
+     "es": "Sign, version and target the release build correctly",
+     "en": "Sign, version and target the release build correctly",
+     "pr": 75
+    },
+    {
+     "type": "feature",
+     "es": "User-defined meals with a reminder each",
+     "en": "User-defined meals with a reminder each",
+     "pr": 53
+    },
+    {
+     "type": "feature",
+     "es": "Share the diary as a PDF over a date range (#18)",
+     "en": "Share the diary as a PDF over a date range (#18)",
+     "pr": 52
+    },
+    {
+     "type": "feature",
+     "es": "Weekly/monthly stats section with calorie bar chart (#11)",
+     "en": "Weekly/monthly stats section with calorie bar chart (#11)",
+     "pr": 51
+    },
+    {
+     "type": "feature",
+     "es": "Scan reticle with sweeping line and success state",
+     "en": "Scan reticle with sweeping line and success state",
+     "pr": 50
+    },
+    {
+     "type": "feature",
+     "es": "Pictogram icons (#12) + i18n extraction (search bar, food label)",
+     "en": "Pictogram icons (#12) + i18n extraction (search bar, food label)",
+     "pr": 48
+    },
+    {
+     "type": "feature",
+     "es": "Offline-first + guest mode + robust sync",
+     "en": "Offline-first + guest mode + robust sync",
+     "pr": 28
+    },
+    {
+     "type": "fix",
+     "es": "Unify remaining routing on appStartState (PR #26 follow-ups)",
+     "en": "Unify remaining routing on appStartState (PR #26 follow-ups)",
+     "pr": 27
+    },
+    {
+     "type": "feature",
+     "es": "Unified startup state (AppStartState) + splash + stable guard",
+     "en": "Unified startup state (AppStartState) + splash + stable guard",
+     "pr": 26
+    }
+   ]
+  },
+  {
+   "versionCode": 102,
+   "versionName": "0.0.1",
+   "tag": "beta-f0b041c",
+   "channel": "beta",
+   "publishedAt": "2026-05-03T11:04:40+02:00",
+   "entries": []
+  },
+  {
+   "versionCode": 102,
+   "versionName": "0.0.1",
+   "tag": "beta-aa523f8",
+   "channel": "beta",
+   "publishedAt": "2026-05-03T11:04:40+02:00",
+   "entries": []
+  },
+  {
+   "versionCode": 100,
+   "versionName": "0.0.1",
+   "tag": "v0.0.1",
+   "channel": "stable",
+   "publishedAt": "2026-04-16T16:18:06+02:00",
+   "entries": []
+  },
+  {
+   "versionCode": 32,
+   "versionName": "0.0.0",
+   "tag": "beta-d9a5aa5",
+   "channel": "beta",
+   "publishedAt": "2026-04-16T16:18:06+02:00",
+   "entries": []
+  },
+  {
+   "versionCode": 32,
+   "versionName": "0.0.0",
+   "tag": "beta-708d0fe",
+   "channel": "beta",
+   "publishedAt": "2026-04-16T16:18:06+02:00",
+   "entries": []
+  },
+  {
+   "versionCode": 32,
+   "versionName": "0.0.0",
+   "tag": "beta-6123803",
+   "channel": "beta",
+   "publishedAt": "2026-04-16T16:18:06+02:00",
+   "entries": []
+  },
+  {
+   "versionCode": 32,
+   "versionName": "0.0.0",
+   "tag": "beta-0abcbd4",
+   "channel": "beta",
+   "publishedAt": "2026-04-16T16:18:06+02:00",
+   "entries": []
+  }
+ ]
+}
