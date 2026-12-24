@@ -1,8 +1,8 @@
 {
-  "versionCode": 30145,
+  "versionCode": 30147,
   "versionName": "0.3.1",
-  "apkUrl": "https://github.com/amt911/calorie-monitor-releases/releases/download/beta-047103677/calorie-monitor-0.3.1.apk",
-  "sha256": "36fd7eee9f80dc9b92ab901ac9f64b2be94244078bfaf8369761c77ee3713140",
-  "notes": "Novedades\n- Puedes deshacer una toma marcada por error, desde la lista de hoy.\n- Efecto cristal en la barra de abajo: se ve pasar la lista por detrás. Se puede apagar en Perfil.\n- Puedes crear recordatorios para pastillas y suplementos, marcar tomas y ver el historial de los últimos 30 días.\n- La notificación permite marcar Tomada o Posponer 15 min aunque la app esté cerrada, y en la pantalla de bloqueo oculta el nombre.\n- La barra de abajo es ahora una píldora que flota: la pantalla respira y las listas pasan por detrás.\n- Puedes importar y exportar tus ejercicios en CSV y descargar una plantilla para empezar.\n- El cuerpo en 3D se mueve con fluidez, y se elige el músculo tocándolo.\n- La pantalla de actualización cuenta qué trae cada versión: novedades, mejoras y arreglos.\n- Una notificación avisa cuando sale una versión nueva, y al tocarla abre sus novedades.\n- A flat 2D muscle map, drawn the way fitness apps draw it\n\nArreglos\n- En la descripción de una receta, el botón de título se aplica a toda la línea.\n- Un aviso de suplemento pospuesto ya no se pierde al reiniciar el móvil.\n- The 3D body no longer closes the app where OpenGL cannot encode sRGB\n- Guardar un alimento ya no se queda unos 10 segundos pensando al volver a la app o cambiar de red.\n- El triángulo de aviso del servidor solo sale cuando el servidor de verdad no responde.\n- Put the technique video and the Google Images search where they are seen\n",
-  "publishedAt": "2026-12-23T22:43:58Z"
+  "apkUrl": "https://github.com/amt911/calorie-monitor-releases/releases/download/beta-ca4fbb6ba/calorie-monitor-0.3.1.apk",
+  "sha256": "21295161d030dac647452b4086099451cd0542e35e41ad7e3e138cf19d16cdfa",
+  "notes": "Arreglos\n- La app ya no se cierra al buscar un alimento con el teclado abierto.\n- La barra de abajo responde siempre al tocarla, aunque el dedo se mueva un poco.\n- La hoja de enlaces de una rutina se cierra con un solo «atrás» después de crear o revocar un enlace.\n- Stop the build daemon before the unit tests\n",
+  "publishedAt": "2026-12-24T16:12:48Z"
 }

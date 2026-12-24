@@ -1,11 +1,44 @@
 {
  "releases": [
   {
+   "versionCode": 30147,
+   "versionName": "0.3.1",
+   "tag": "beta-ca4fbb6ba",
+   "channel": "beta",
+   "publishedAt": "2026-12-24T16:12:26Z",
+   "entries": [
+    {
+     "type": "fix",
+     "es": "La app ya no se cierra al buscar un alimento con el teclado abierto.",
+     "en": "The app no longer closes when you search for a food with the keyboard open.",
+     "pr": 341
+    },
+    {
+     "type": "fix",
+     "es": "La barra de abajo responde siempre al tocarla, aunque el dedo se mueva un poco.",
+     "en": "The bottom bar always responds to a tap, even if your finger moves a little.",
+     "pr": 341
+    },
+    {
+     "type": "fix",
+     "es": "La hoja de enlaces de una rutina se cierra con un solo «atrás» después de crear o revocar un enlace.",
+     "en": "A routine's share links sheet closes with a single back press after you create or revoke a link.",
+     "pr": 341
+    },
+    {
+     "type": "fix",
+     "es": "Stop the build daemon before the unit tests",
+     "en": "Stop the build daemon before the unit tests",
+     "pr": 336
+    }
+   ]
+  },
+  {
    "versionCode": 30145,
    "versionName": "0.3.1",
    "tag": "beta-047103677",
    "channel": "beta",
-   "publishedAt": "2026-12-23T22:43:44Z",
+   "publishedAt": "2026-12-23T23:11:41+01:00",
    "entries": [
     {
      "type": "fix",
