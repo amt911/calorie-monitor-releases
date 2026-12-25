@@ -1,11 +1,19 @@
 {
  "releases": [
   {
+   "versionCode": 30148,
+   "versionName": "0.3.1",
+   "tag": "beta-12a012a90",
+   "channel": "beta",
+   "publishedAt": "2026-12-25T12:35:31Z",
+   "entries": []
+  },
+  {
    "versionCode": 30147,
    "versionName": "0.3.1",
    "tag": "beta-ca4fbb6ba",
    "channel": "beta",
-   "publishedAt": "2026-12-24T16:12:26Z",
+   "publishedAt": "2026-12-24T16:22:41+01:00",
    "entries": [
     {
      "type": "fix",

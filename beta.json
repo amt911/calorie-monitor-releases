@@ -1,8 +1,8 @@
 {
-  "versionCode": 30147,
+  "versionCode": 30148,
   "versionName": "0.3.1",
-  "apkUrl": "https://github.com/amt911/calorie-monitor-releases/releases/download/beta-ca4fbb6ba/calorie-monitor-0.3.1.apk",
-  "sha256": "21295161d030dac647452b4086099451cd0542e35e41ad7e3e138cf19d16cdfa",
-  "notes": "Arreglos\n- La app ya no se cierra al buscar un alimento con el teclado abierto.\n- La barra de abajo responde siempre al tocarla, aunque el dedo se mueva un poco.\n- La hoja de enlaces de una rutina se cierra con un solo «atrás» después de crear o revocar un enlace.\n- Stop the build daemon before the unit tests\n",
-  "publishedAt": "2026-12-24T16:12:48Z"
+  "apkUrl": "https://github.com/amt911/calorie-monitor-releases/releases/download/beta-12a012a90/calorie-monitor-0.3.1.apk",
+  "sha256": "283051ad60ae77f05b88215379c7d0b0ef13c6fbb4b901af30186c8a9d94afd9",
+  "notes": "Versión 0.3.1\n",
+  "publishedAt": "2026-12-25T12:35:44Z"
 }
