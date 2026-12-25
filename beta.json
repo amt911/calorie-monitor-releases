@@ -1,8 +1,8 @@
 {
-  "versionCode": 30148,
+  "versionCode": 30149,
   "versionName": "0.3.1",
-  "apkUrl": "https://github.com/amt911/calorie-monitor-releases/releases/download/beta-12a012a90/calorie-monitor-0.3.1.apk",
-  "sha256": "283051ad60ae77f05b88215379c7d0b0ef13c6fbb4b901af30186c8a9d94afd9",
-  "notes": "Versión 0.3.1\n",
-  "publishedAt": "2026-12-25T12:35:44Z"
+  "apkUrl": "https://github.com/amt911/calorie-monitor-releases/releases/download/beta-e57435053/calorie-monitor-0.3.1.apk",
+  "sha256": "266d6c8c2f50244405bdc839e6d6c807822247b7c7ca85dfbca8fd922c64949a",
+  "notes": "Novedades\n- Puedes marcar una pastilla como medicación importante: si no marcas la toma, la app te lo recuerda cada hora hasta el final del día siguiente y te avisa de que no dobles la dosis.\n\nMejoras\n- La hora de los suplementos y pastillas ahora es orientativa.\n",
+  "publishedAt": "2026-12-25T19:39:35Z"
 }

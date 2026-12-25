@@ -1,11 +1,32 @@
 {
  "releases": [
   {
+   "versionCode": 30149,
+   "versionName": "0.3.1",
+   "tag": "beta-e57435053",
+   "channel": "beta",
+   "publishedAt": "2026-12-25T19:39:18Z",
+   "entries": [
+    {
+     "type": "feature",
+     "es": "Puedes marcar una pastilla como medicación importante: si no marcas la toma, la app te lo recuerda cada hora hasta el final del día siguiente y te avisa de que no dobles la dosis.",
+     "en": "You can mark a pill as important medication: if you don't tick the dose, the app reminds you every hour until the end of the next day and warns you not to double it.",
+     "pr": 343
+    },
+    {
+     "type": "improvement",
+     "es": "La hora de los suplementos y pastillas ahora es orientativa.",
+     "en": "The time of pills and supplements is now approximate.",
+     "pr": 343
+    }
+   ]
+  },
+  {
    "versionCode": 30148,
    "versionName": "0.3.1",
    "tag": "beta-12a012a90",
    "channel": "beta",
-   "publishedAt": "2026-12-25T12:35:31Z",
+   "publishedAt": "2026-12-25T12:38:52+01:00",
    "entries": []
   },
   {
