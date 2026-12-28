@@ -1,8 +1,8 @@
 {
-  "versionCode": 30149,
+  "versionCode": 30150,
   "versionName": "0.3.1",
-  "apkUrl": "https://github.com/amt911/calorie-monitor-releases/releases/download/beta-e57435053/calorie-monitor-0.3.1.apk",
-  "sha256": "266d6c8c2f50244405bdc839e6d6c807822247b7c7ca85dfbca8fd922c64949a",
-  "notes": "Novedades\n- Puedes marcar una pastilla como medicación importante: si no marcas la toma, la app te lo recuerda cada hora hasta el final del día siguiente y te avisa de que no dobles la dosis.\n\nMejoras\n- La hora de los suplementos y pastillas ahora es orientativa.\n",
-  "publishedAt": "2026-12-25T19:39:35Z"
+  "apkUrl": "https://github.com/amt911/calorie-monitor-releases/releases/download/beta-ba203018c/calorie-monitor-0.3.1.apk",
+  "sha256": "649366bdd60d0d28205af81d8c0e791fc40de789e4c1b1821b1530adb5b28da1",
+  "notes": "Novedades\n- Planifica la comida de mañana (o de otro día) y guárdala: ese día sale en Inicio y, cuando te la comas, pasa al diario con un toque. Se puede editar o descartar\n- Marca alimentos como favoritos con la estrella y fíltralos en el listado\n\nMejoras\n- El planificador admite recetas enteras y tiene a mano tus alimentos y recetas favoritos\n",
+  "publishedAt": "2026-12-28T09:56:42Z"
 }

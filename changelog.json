@@ -1,11 +1,38 @@
 {
  "releases": [
   {
+   "versionCode": 30150,
+   "versionName": "0.3.1",
+   "tag": "beta-ba203018c",
+   "channel": "beta",
+   "publishedAt": "2026-12-28T09:56:26Z",
+   "entries": [
+    {
+     "type": "feature",
+     "es": "Planifica la comida de mañana (o de otro día) y guárdala: ese día sale en Inicio y, cuando te la comas, pasa al diario con un toque. Se puede editar o descartar",
+     "en": "Plan tomorrow's meal, or any other day's, and save it: it shows on Home that day and goes to the diary with one tap once you eat it. You can edit or discard it",
+     "pr": 344
+    },
+    {
+     "type": "feature",
+     "es": "Marca alimentos como favoritos con la estrella y fíltralos en el listado",
+     "en": "Star your favourite foods and filter the list by them",
+     "pr": 344
+    },
+    {
+     "type": "improvement",
+     "es": "El planificador admite recetas enteras y tiene a mano tus alimentos y recetas favoritos",
+     "en": "The planner takes whole recipes and keeps your favourite foods and recipes at hand",
+     "pr": 344
+    }
+   ]
+  },
+  {
    "versionCode": 30149,
    "versionName": "0.3.1",
    "tag": "beta-e57435053",
    "channel": "beta",
-   "publishedAt": "2026-12-25T19:39:18Z",
+   "publishedAt": "2026-12-25T19:33:43+01:00",
    "entries": [
     {
      "type": "feature",
