@@ -1,8 +1,8 @@
 {
-  "versionCode": 30150,
+  "versionCode": 30152,
   "versionName": "0.3.1",
-  "apkUrl": "https://github.com/amt911/calorie-monitor-releases/releases/download/beta-ba203018c/calorie-monitor-0.3.1.apk",
-  "sha256": "649366bdd60d0d28205af81d8c0e791fc40de789e4c1b1821b1530adb5b28da1",
-  "notes": "Novedades\n- Planifica la comida de mañana (o de otro día) y guárdala: ese día sale en Inicio y, cuando te la comas, pasa al diario con un toque. Se puede editar o descartar\n- Marca alimentos como favoritos con la estrella y fíltralos en el listado\n\nMejoras\n- El planificador admite recetas enteras y tiene a mano tus alimentos y recetas favoritos\n",
-  "publishedAt": "2026-12-28T09:56:42Z"
+  "apkUrl": "https://github.com/amt911/calorie-monitor-releases/releases/download/beta-e02d50b8e/calorie-monitor-0.3.1.apk",
+  "sha256": "2822d591dd58beadb681a3e8380cbf63d30d87885d7cbab462d74e1d5403f72d",
+  "notes": "Mejoras\n- Los planes de comida de otros días sin apuntar se juntan en una sola línea en Inicio, que se abre al tocarla\n",
+  "publishedAt": "2026-12-28T12:19:35Z"
 }

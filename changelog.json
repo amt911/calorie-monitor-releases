@@ -1,11 +1,26 @@
 {
  "releases": [
   {
+   "versionCode": 30152,
+   "versionName": "0.3.1",
+   "tag": "beta-e02d50b8e",
+   "channel": "beta",
+   "publishedAt": "2026-12-28T12:19:09Z",
+   "entries": [
+    {
+     "type": "improvement",
+     "es": "Los planes de comida de otros días sin apuntar se juntan en una sola línea en Inicio, que se abre al tocarla",
+     "en": "Meal plans from earlier days that were never logged share one line on Home; tap it to open them",
+     "pr": 346
+    }
+   ]
+  },
+  {
    "versionCode": 30150,
    "versionName": "0.3.1",
    "tag": "beta-ba203018c",
    "channel": "beta",
-   "publishedAt": "2026-12-28T09:56:26Z",
+   "publishedAt": "2026-12-28T10:07:01+01:00",
    "entries": [
     {
      "type": "feature",
