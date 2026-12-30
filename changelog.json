@@ -1,11 +1,38 @@
 {
  "releases": [
   {
+   "versionCode": 30153,
+   "versionName": "0.3.1",
+   "tag": "beta-5bf66da3e",
+   "channel": "beta",
+   "publishedAt": "2026-12-30T11:20:19Z",
+   "entries": [
+    {
+     "type": "feature",
+     "es": "Reparte el día entre tus comidas con un solo deslizador: cada una muestra su porcentaje, sus kcal y sus macros.",
+     "en": "Split the day over your meals with one slider: each shows its percent, its kcal and its macros.",
+     "pr": 347
+    },
+    {
+     "type": "fix",
+     "es": "El botón de guardar de Editar perfil ya no queda detrás de la barra de abajo.",
+     "en": "The save button in Edit profile no longer sits behind the bottom bar.",
+     "pr": 347
+    },
+    {
+     "type": "improvement",
+     "es": "El botón de añadir es redondo y va alineado con la barra de abajo, y las paletas de color están en columnas.",
+     "en": "The add button is round and lines up with the bottom bar, and the colour palettes stand in columns.",
+     "pr": 347
+    }
+   ]
+  },
+  {
    "versionCode": 30152,
    "versionName": "0.3.1",
    "tag": "beta-e02d50b8e",
    "channel": "beta",
-   "publishedAt": "2026-12-28T12:19:09Z",
+   "publishedAt": "2026-12-28T12:29:37+01:00",
    "entries": [
     {
      "type": "improvement",

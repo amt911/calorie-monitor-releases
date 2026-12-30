@@ -1,8 +1,8 @@
 {
-  "versionCode": 30152,
+  "versionCode": 30153,
   "versionName": "0.3.1",
-  "apkUrl": "https://github.com/amt911/calorie-monitor-releases/releases/download/beta-e02d50b8e/calorie-monitor-0.3.1.apk",
-  "sha256": "2822d591dd58beadb681a3e8380cbf63d30d87885d7cbab462d74e1d5403f72d",
-  "notes": "Mejoras\n- Los planes de comida de otros días sin apuntar se juntan en una sola línea en Inicio, que se abre al tocarla\n",
-  "publishedAt": "2026-12-28T12:19:35Z"
+  "apkUrl": "https://github.com/amt911/calorie-monitor-releases/releases/download/beta-5bf66da3e/calorie-monitor-0.3.1.apk",
+  "sha256": "97262344d86a6c0ddd9aed6727f72f7807b863484727f0122bfb9def66928ffc",
+  "notes": "Novedades\n- Reparte el día entre tus comidas con un solo deslizador: cada una muestra su porcentaje, sus kcal y sus macros.\n\nArreglos\n- El botón de guardar de Editar perfil ya no queda detrás de la barra de abajo.\n\nMejoras\n- El botón de añadir es redondo y va alineado con la barra de abajo, y las paletas de color están en columnas.\n",
+  "publishedAt": "2026-12-30T11:21:42Z"
 }
